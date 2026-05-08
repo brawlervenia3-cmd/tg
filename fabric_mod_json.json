@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mc-telegram-bot",
+  "version": "1.0.0",
+  "name": "McTelegramBot",
+  "description": "Клиентский мод — отправляет твои данные (ник, сервер, режим, жизни, голод, броня, координаты, инвентарь) в Telegram.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mctelegrambot.mod.McTelegramMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4"
+  }
+}
